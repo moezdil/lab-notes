@@ -1,0 +1,42 @@
+Planned curriculum. Titles may change over time.
+
+- [ ] 1. Slinky Explained: Slurm Inside Kubernetes
+- [ ] 2. Install Slinky with Helm and Run a Smoke Job
+- [ ] 3. Slinky Operator and Bridge: What Each One Does
+- [ ] 4. The History of Slinky
+- [ ] 5. Which Kubernetes Resources Define a Slinky Slurm Cluster?
+- [ ] 6. NodeSet Explained: Worker Pools in Slinky
+- [ ] 7. Trace sbatch Into a Worker Pod
+- [ ] 8. From Helm Values to Worker Registration
+- [ ] 9. Slinky 1.1, 1.2 and 1.3: What Changed?
+- [ ] 10. Dynamic Topology in Slinky
+- [ ] 11. Webhook TLS and Admission in Slinky
+- [ ] 12. Ship Code, Data and Images to Slurm Workers
+- [ ] 13. Slinky + NVIDIA GPU Operator
+- [ ] 14. ComputeDomain and IMEX: Read an NVL72 Deployment
+- [ ] 15. Topograph: Generate Slurm Topology from Kubernetes Data
+- [ ] 16. Scale Slinky NodeSet to Zero and Back
+- [ ] 17. Pod Admission and Privilege Boundaries
+- [ ] 18. Slinky + Prometheus + Grafana: Monitoring
+- [ ] 19. Troubleshoot Slinky: Operator Logs, CRD Status
+- [ ] 20. Build a Production-Like Slinky Reference Deployment
+- [ ] 21. Upgrade Slinky Operator and Slurm Chart: Measure the Interruption
+- [ ] 22. Slinky Authentication: Daemon Auth, REST and JWT
+- [ ] 23. slurm-bridge Explained: Slurm as K8s Scheduler
+- [ ] 24. Trace One Pod from Admission to Kubelet
+- [ ] 25. Follow One GPU from ResourceSlice to Container
+- [ ] 26. How Native Slurm Jobs and Bridge Pods Share Nodes Over Time
+- [ ] 27. Share a Slinky Cluster Fairly: Accounts, QOS and Fairshare
+- [ ] 28. Hybrid Architecture: Slurm Training + K8s Inference
+- [ ] 29. Slurm on Kubernetes Elsewhere: Soperator, SUNK, EKS and Together AI
+- [ ] 30. Upgrade the Bridge and Measure the Interruption
+- [ ] 31. Measure Slinky Controller Failover
+- [ ] 32. Slurm REST API in Slinky: slurmrestd as Pod
+- [ ] 33. Verify Bridge Allocation Cleanup
+- [ ] 34. Simulate Spot Worker Loss in Slinky and Count the Cost
+- [ ] 35. Schedule a Gang with PodGroup
+- [ ] 36. Enforce Tenant Identity Across Kubernetes and Slurm
+- [ ] 37. Give Researchers a Login Node in Slinky
+- [ ] 38. Restore Slinky State in an Isolated Namespace
+- [ ] 39. When CPU DRA Changes the Container cpuset
+- [ ] 40. Slinky Capstone: Prove Both Execution Paths

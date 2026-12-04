@@ -1,0 +1,72 @@
+Planned curriculum. Titles may change over time.
+
+- [ ] 1. Slurm Explained: How a Shared Cluster Runs Your Job
+- [ ] 2. Run a Slurm Cluster on Your Laptop
+- [ ] 3. Your First Slurm Job: Job, Allocation and Output
+- [ ] 4. The History of Slurm: From LLNL to SchedMD
+- [ ] 5. NVIDIA Acquired SchedMD: What the Release Timeline Shows
+- [ ] 6. Inspect a Slurm Job and Its Steps
+- [ ] 7. Write a Slurm Batch Script with #SBATCH
+- [ ] 8. sinfo Explained: Your Cluster at a Glance
+- [ ] 9. Inspect Jobs and Nodes with scontrol
+- [ ] 10. Partitions, Nodes and Queues in Slurm
+- [ ] 11. Slurm Architecture and the Compose Lab
+- [ ] 12. Tasks, Threads and CPU Binding
+- [ ] 13. MUNGE, auth/slurm and REST JWT
+- [ ] 14. slurm.conf Explained Line by Line
+- [ ] 15. Interactive Jobs: salloc and srun Explained
+- [ ] 16. Production Slurm Architecture: What Breaks First?
+- [ ] 17. Why Is My Slurm Job Pending? Read the Reason First
+- [ ] 18. What Happens When a Slurm Job Hits Its Time Limit?
+- [ ] 19. Job Arrays: Run 100 Jobs With One Command
+- [ ] 20. Run a Heterogeneous Slurm Job
+- [ ] 21. Cancel, Hold, Release: Job Lifecycle
+- [ ] 22. Job Dependencies: Run B Only If A Succeeds
+- [ ] 23. Requesting Resources: --cpus-per-task, --mem, --time
+- [ ] 24. GRES Explained: How Slurm Sees GPUs
+- [ ] 25. One GPU: Why the Second Job Waits
+- [ ] 26. Slurm Network Topology and GPU Affinity
+- [ ] 27. Backfill Scheduling: How Slurm Fills Gaps
+- [ ] 28. Fairshare Explained: Why Your Job Waits
+- [ ] 29. Slurm QOS: Priority, Preemption and Limits
+- [ ] 30. Slurm Accounts and Associations
+- [ ] 31. Slurm Preemption: What Happens to the Lower-Priority Job?
+- [ ] 32. Limits: Max Jobs, Max GPUs Per User
+- [ ] 33. slurmdbd Explained: Accounting and Database Outages
+- [ ] 34. sacct Explained: Your Job History
+- [ ] 35. sacctmgr Explained: Manage Users and Accounts
+- [ ] 36. sstat Explained: Live Job Stats
+- [ ] 37. sreport Explained: Who Used How Many GPUs?
+- [ ] 38. Monitor Slurm with Built-In OpenMetrics and Prometheus
+- [ ] 39. Debug a Failed Slurm Job Using Its Job ID
+- [ ] 40. Diagnose a Slurm Job OOM with cgroup v2
+- [ ] 41. Drain, Resume and Requeue in Slurm
+- [ ] 42. Debug a Prolog or Epilog Failure
+- [ ] 43. Multi-Node Slurm Jobs: Allocation vs. Task Placement
+- [ ] 44. MPI on Slurm: srun --mpi=pmix Explained
+- [ ] 45. NCCL on Slurm: Verify a Collective and Read the Transport
+- [ ] 46. Checkpoint and Resume a Slurm Training Job
+- [ ] 47. What Happens When 100 Jobs Write to NFS?
+- [ ] 48. NFS, Lustre and BeeGFS: How the Architectures Differ
+- [ ] 49. Reserve a Slurm Maintenance Window
+- [ ] 50. Environment Modules: module load Explained
+- [ ] 51. Register a Configless Slurm Worker
+- [ ] 52. Read Job Resource Usage with sacct and seff
+- [ ] 53. Container Options on Slurm: OCI, Pyxis and scrun
+- [ ] 54. Enroot Explained: Rootless Containers for Slurm
+- [ ] 55. Pyxis Explained: srun --container-image
+- [ ] 56. Run PyTorch Container on Slurm With Pyxis
+- [ ] 57. Run a SIF Image on Slurm with Apptainer
+- [ ] 58. OCI Bundles and scrun on Slurm: 26.05 vs. 26.11
+- [ ] 59. Run vLLM on Slurm: Verify the CUDA Image and Driver
+- [ ] 60. Fit and Measure an LLM on One GPU
+- [ ] 61. Route Kubernetes Traffic to vLLM on Slurm
+- [ ] 62. Operate vLLM on Slurm: Restart, Readiness and Metrics
+- [ ] 63. Build a Production-Like Slurm Lab: 5 VMs, NFS, systemd
+- [ ] 64. Deploy Slurm With Ansible: One Command, Every Node
+- [ ] 65. Measure Slurm Controller Failover
+- [ ] 66. Who Can SSH to a Compute Node? LDAP, SSSD and pam_slurm_adopt
+- [ ] 67. Drain an Unhealthy Slurm Node with Node Health Check
+- [ ] 68. Upgrade Slurm with Running Jobs: What Survives?
+- [ ] 69. Restore Slurm Controller State and Accounting
+- [ ] 70. Slurm Capstone: Decide Whether the Cluster Is Ready
