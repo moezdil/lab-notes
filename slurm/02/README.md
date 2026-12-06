@@ -21,6 +21,9 @@ docker exec slurm-cpu-worker-1 uname -r
 docker exec slurm-cpu-worker-2 uname -r
 ```
 
+The image in the video, pinned by digest:
+`giovtorres/slurm-docker-cluster:26.05.5-3.0.2@sha256:947fca3c27d78abcdf97f21639e3483a2d6c0569ec812cb514e9cdf2526e0d90`
+
 Reset: `make clean && make up`
 
 ## Exercise
