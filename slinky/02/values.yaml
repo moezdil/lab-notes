@@ -1,0 +1,31 @@
+clusterName: lab
+nodesets:
+  slinky: {}
+partitions:
+  all:
+    enabled: true
+controller:
+  slurmctld:
+    image:
+      tag: 26.05.6-ubuntu26.04
+      digest: sha256:4e243b8da673682619252074f827032947b650273e73686601fa0bf4f0cfbe14
+  reconfigure:
+    image:
+      tag: 26.05.6-ubuntu26.04
+      digest: sha256:4e243b8da673682619252074f827032947b650273e73686601fa0bf4f0cfbe14
+  logfile:
+    image:
+      digest: sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
+restapi:
+  slurmrestd:
+    image:
+      tag: 26.05.6-ubuntu26.04
+      digest: sha256:293b2429248c609e27563529029c4a4bec7141375819cd092bfb6395e7e8face
+nodesetDefaults:
+  slurmd:
+    image:
+      tag: 26.05.6-ubuntu26.04
+      digest: sha256:0f3d21eaca20b5c1278db869a252acb70c371a6b7645afdd2b60398809382363
+  logfile:
+    image:
+      digest: sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
